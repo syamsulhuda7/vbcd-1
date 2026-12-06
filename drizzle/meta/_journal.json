@@ -15,6 +15,13 @@
       "when": 1796543491543,
       "tag": "0001_mute_the_hunter",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1796544927109,
+      "tag": "0002_blue_pride",
+      "breakpoints": true
     }
   ]
 }
